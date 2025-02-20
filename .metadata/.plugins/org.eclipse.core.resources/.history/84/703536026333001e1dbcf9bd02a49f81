@@ -1,0 +1,58 @@
+package com.example.practice;
+
+class OrderLine{
+
+    BigDecimal unitPrice;
+    Double quantity;
+
+    public OrderLine() {
+
+    }
+
+    public OrderLine(BigDecimal unitPrice, Double quantity) {
+        super();
+        this.unitPrice = unitPrice;
+        this.quantity = quantity;
+    }
+
+
+
+ 
+
+    public BigDecimal getUnitPrice() {
+        return unitPrice;
+    }
+
+ 
+
+ 
+
+    public void setUnitPrice(BigDecimal unitPrice) {
+        this.unitPrice = unitPrice;
+    }
+
+ 
+
+ 
+
+    public Double getQuantity() {
+        return quantity;
+    }
+
+ 
+
+ 
+
+    public void setQuantity(Double quantity) {
+        this.quantity = quantity;
+    }
+
+ 
+
+ 
+
+    @Override
+    public String toString() {
+        return "OrderLine [unitPrice=" + unitPrice + ", quantity=" + quantity + "]";
+    }
+}

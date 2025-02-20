@@ -1,0 +1,36 @@
+package com.example.demo1.java8.logicalProgram;
+
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+import java.util.Map;
+import java.util.Optional;
+import java.util.stream.Collectors;
+
+public class MaxSalaryByDepartment {
+
+public static void main(String[] args) {
+		
+		List<Employee> list = new ArrayList<Employee>();
+		
+		list.add(new Employee(1, "Sadav", "IT", 1000));
+		list.add(new Employee(2, "Ashok", "IT", 10000));
+		list.add(new Employee(4, "Rahul", "Finance", 7689));
+		list.add(new Employee(5, "Sumit", "Finance", 17689));
+
+/*		Map<Integer, Employee> map = list.stream().collect(Collectors.toMap(Employee::getId, Function.identity()));
+		
+		Map<Integer, List<Employee>> mapList = list.stream().
+				collect(Collectors.groupingBy(Employee::getId, Collectors.toList()));
+		
+		System.out.println(map);
+		System.out.println(mapList); 	*/
+		
+		Map<String, Optional<Employee>> maxSalaryByDepartment = list.stream().collect(
+				Collectors.groupingBy(Employee::getDepartment,
+							Collectors.maxBy(Comparator.comparingInt(Employee::getSalary))));
+		
+		System.out.println(maxSalaryByDepartment);
+		
+	}
+}

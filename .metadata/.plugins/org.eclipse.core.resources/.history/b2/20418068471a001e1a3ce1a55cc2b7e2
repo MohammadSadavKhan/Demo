@@ -1,0 +1,20 @@
+package com.example.practice;
+
+public class Student {
+
+	public static Student student = null;
+	
+	
+	private Student() {
+		
+	}
+	
+	private static Student getInstance() {
+		if(student != null) {
+			student = new Student();
+		}
+		
+		return student;
+	}
+	
+}

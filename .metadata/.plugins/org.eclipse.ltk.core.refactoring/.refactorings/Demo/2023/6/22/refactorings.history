@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;Demo/src/demo/Test.java&apos; to &apos;CountCharacters.java&apos;" description="Rename resource &apos;Test.java&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/demo/Test.java" name="CountCharacters.java" stamp="1685712739336" updateReferences="true"/>
+</session>

@@ -1,0 +1,15 @@
+package com.example.practice;
+
+
+//		Input : ((() Output : 2 Explanation : ()
+//	    Input: ())()()) Output : 6 Explanation: () () ()
+//	    Input: ()(())))) Output: 6 Explanation: ()(())
+
+public class Test {
+
+	public static void main(String[] args) {
+		
+		
+		
+	}
+}

@@ -1,0 +1,27 @@
+package com.example.demo1.practiceWithLogicalExm;
+
+import java.util.ArrayList;
+import java.util.List;
+
+//Count all list characters
+public class CountCharacters {
+
+	public static void main(String[] args) {
+		
+		List<String> str = new ArrayList<String>();
+		
+		str.add("Mohammad");
+		str.add("Sadav");
+		str.add("Khan");
+		
+		int l = (int) str.stream().mapToInt(s -> s.length()).sum();
+		
+		System.out.println(l);
+		
+		String s1 = "Sadav";
+		String s2 = new String("Sadav");
+		
+		System.out.println(s1.equals(s2));
+		System.out.println(s1 == s2);
+	}
+}

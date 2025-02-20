@@ -1,0 +1,5 @@
+package com.example.practice;
+
+public final class Student {
+
+}

@@ -1,0 +1,23 @@
+package com.example.practice;
+
+public class Demo {
+
+	public static String rev(String str) {
+		
+		if(str.isEmpty()) {
+			return str;
+		}
+		else {
+			return rev(str.substring(1) + str.charAt(0));
+		}
+	}
+	
+	public static void main(String[] args) {
+		
+		String s1 = "Mohammad";
+		
+		String s2 = Demo.rev(s1);
+		
+		System.out.println(s2);
+	}
+}

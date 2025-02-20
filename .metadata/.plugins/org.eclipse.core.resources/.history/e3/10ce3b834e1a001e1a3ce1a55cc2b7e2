@@ -1,0 +1,20 @@
+package com.example.practice;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Demo {
+
+	public static void main(String[] args) {
+		
+		List<Employee> list = new ArrayList<Employee>();
+		
+		list.add(new Employee(2, "Sadav", 34566));
+		list.add(new Employee(34, "Rahul", 67345));
+		list.add(new Employee(1, "Amit", 6785));
+		list.add(new Employee(34, "Ram", 13334));
+		list.add(new Employee(56, "Sumit", 898));
+		
+		
+	}
+}

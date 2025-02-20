@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;JavaDemo/src/main/java/com/example/test&apos; to &apos;demo1&apos;" description="Rename resource &apos;test&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/com/example/test" name="demo1" stamp="1685952511440" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;JavaDemo/src/main/java/com/example/practice/Test.java&apos; to &apos;CharCount.java&apos;" description="Rename resource &apos;Test.java&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/com/example/practice/Test.java" name="CharCount.java" stamp="1686115901560" updateReferences="true"/>
+</session>

@@ -1,0 +1,14 @@
+package com.example.practice;
+
+public final class Student {
+
+	final String name;
+	
+	public Student(String name) {
+		this.name = name;
+	}
+	
+	public String getName() {
+		return this.name;
+	}
+}

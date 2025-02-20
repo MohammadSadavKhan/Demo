@@ -1,0 +1,15 @@
+package com.example.practice;
+
+public class Test {
+
+	public static Test test;
+
+	
+	private void Test() {
+		
+	}
+	
+	public static Test getInstance( ) {
+		
+	}
+}

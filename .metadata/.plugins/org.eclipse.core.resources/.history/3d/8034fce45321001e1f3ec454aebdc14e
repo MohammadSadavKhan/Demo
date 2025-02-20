@@ -1,0 +1,20 @@
+package com.example.practice;
+
+public class Test {
+
+	public static Test test = null;
+
+	
+	private void Test() {
+		super();
+	}
+	
+	public static Test getInstance( ) {
+		
+		if(test == null) {
+			test =  new Test();
+		}
+		
+		return test;
+	}
+}

@@ -1,0 +1,32 @@
+package com.example.demo1.practiceWithLogicalExm;
+
+public class FibonacciSeries {
+
+	public static void print(int count) {
+		
+		if(count > 0) {
+			
+			int f1=0, f2=1, f3;
+			
+			System.out.print(f1 +" , "+f2);
+			
+			for(int i = 2; i < count; ++i) {
+				
+				f3 = f1 + f2;
+				System.out.print(" , " + f3);
+				f1 = f2;
+				f2 = f3;
+			}
+		} else {
+			System.out.println("Plz give count greater than 0");
+		}
+	}
+	
+	public static void main(String[] args) {
+		
+/*		Scanner sc = new Scanner(System.in);
+		System.out.print("Please enter counter : ");
+		int count = sc.nextInt(); */
+		print(18);
+	}
+}

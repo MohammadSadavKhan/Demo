@@ -1,0 +1,93 @@
+package com.example.practice;
+
+import java.math.BigDecimal;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Optional;
+
+public class Test {
+
+ 
+
+    public static void main(String[] args) {
+
+        double diffunitprice = 0.00999999999839929;
+
+        double diffunitprice1 = 0.00999999999839929d;
+        System.out.println(diffunitprice);
+        System.out.println(new BigDecimal(diffunitprice).setScale(2, BigDecimal.ROUND_HALF_UP));
+        System.out.println(new BigDecimal(diffunitprice).setScale(2, BigDecimal.ROUND_HALF_UP).doubleValue());
+        System.out.println(new BigDecimal(diffunitprice).setScale(2, BigDecimal.ROUND_HALF_UP).doubleValue() * 100);
+        System.out.println("--");
+        System.out.println((new BigDecimal(diffunitprice).setScale(2, BigDecimal.ROUND_HALF_UP).doubleValue() * 100)%1.0d);
+
+        System.out.println(new BigDecimal(diffunitprice).setScale(1, BigDecimal.ROUND_DOWN).doubleValue());
+        diffunitprice1 = new BigDecimal(diffunitprice1).setScale(1, BigDecimal.ROUND_DOWN).doubleValue();
+        System.out.println(diffunitprice1);
+
+
+        System.out.println();
+        BigDecimal unitPrice = new BigDecimal(831.94);
+        System.out.println(unitPrice.add(new BigDecimal(diffunitprice / 2.0)).setScale(2, BigDecimal.ROUND_HALF_UP)  );
+
+        System.out.println();
+        Map<BigDecimal , Double> map = new HashMap<BigDecimal , Double>();
+        map.put(new BigDecimal(831.94), 2.0d);
+        map.put(new BigDecimal(1122.30), 2.0d);
+        map.put(new BigDecimal(1354.66), 3.0d);
+        map.put(new BigDecimal(967.51), 3.0d);
+
+        OrderLine ol1 = new OrderLine(new BigDecimal(1354.66), 3.0);
+        OrderLine ol2 = new OrderLine(new BigDecimal(967.51), 3.0);
+        OrderLine ol3 = new OrderLine(new BigDecimal(1122.3), 2.0);
+        OrderLine ol4 = new OrderLine(new BigDecimal(831.94), 2.0);
+        List<OrderLine> olList = new ArrayList<OrderLine>();
+        olList.add(ol1);olList.add(ol2);olList.add(ol3);olList.add(ol4);
+        
+        Double value = new BigDecimal(0.00999999999839929).setScale(2, BigDecimal.ROUND_HALF_UP).doubleValue() * 100;
+        
+        System.out.println("S2 : "+value);
+        System.out.println("S1 : "+olList.stream()
+                .filter(e -> (value)
+                        % e.getQuantity() == 0.0)
+                .findFirst());
+      
+       /* .filter(e -> (new BigDecimal(0.00999999999839929).setScale(2, BigDecimal.ROUND_HALF_UP).doubleValue() * 100)
+                % e.getQuantity() == 0.0) */
+        
+        //Optional<OrderLine> ol =  null;
+        Optional<OrderLine> ol = olList.stream()
+                .filter(e -> (new BigDecimal(0.00999999999839929).setScale(2, BigDecimal.ROUND_HALF_UP).doubleValue() * 100)
+                        % e.getQuantity() == 0.0)
+                .findFirst();
+
+System.out.println("O1 : "+ ol.isPresent());
+
+        if(ol.isPresent())
+        {
+      System.out.println("in if111");  	
+            System.out.println("If Block");
+            ol.get().setUnitPrice(ol.get().getUnitPrice().add(new BigDecimal(0.00999999999839929d / 1.0d))
+.setScale(2, BigDecimal.ROUND_HALF_UP));
+        }
+        else
+        {
+        	
+            System.out.println("Else Block");
+            System.out.println("ol----"+ ol);
+        }
+       
+        System.out.println(ol.isPresent());
+
+        //System.out.println(ol.get());
+
+    }
+
+    //ol1 = Optional.of(elligibleollist.stream()
+// .filter(e -> (new BigDecimal(diffunitprice).setScale(2,
+// BigDecimal.ROUND_HALF_UP).doubleValue() * 100) % e.getQuantity() == 0.0)
+// .findFirst().orElse(null));
+
+}
