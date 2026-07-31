@@ -7,7 +7,7 @@ import java.util.List;
 public class SortIntElementWithComparable {
 
 	public static void main(String[] args) {
-		
+		 
 		List<Student> students = new ArrayList<Student>();
 		
 		students.add(new Student(32, "Sadav"));
@@ -17,10 +17,10 @@ public class SortIntElementWithComparable {
 		
 		Collections.sort(students);
 		
-//		System.out.println(students);
+		System.out.println(students);
 		
-//		students.forEach(s -> System.out.println(s));
-		
+		students.forEach(s -> System.out.println(s));
+		System.out.println("===========================");
 		students.stream().forEach(s -> System.out.println(s));
 	}
 }

@@ -32,7 +32,7 @@ class CocaCola extends Pizza {
 public class Demo2MultiLevel {
 
 	public static void main(String[] args) {
-
+		
 		Food f1 = new Food();
 		f1.order();
 		System.out.println("============================");

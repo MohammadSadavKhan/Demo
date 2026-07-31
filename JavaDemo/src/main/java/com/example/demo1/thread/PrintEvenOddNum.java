@@ -6,37 +6,38 @@ public class PrintEvenOddNum {
 	
 	public void printOddNum() {
 		
+		for(int i=1; i<num; i++) {
+			if(i % 2 != 0) {
+				System.out.println("Odd num :" +Thread.currentThread().getName() +" : "+i);
+			}
+		}
+		
 		synchronized (this) {
 			
-			for(int i=0; i<=num; i++) {
-				if(i % 2 != 0) {
-					System.out.println("Old Number:" + Thread.currentThread().getName()+" : "+i);
-				}
-			}
-			
 			try {
-				wait(10);
-			} catch (InterruptedException e) {
-				e.printStackTrace();
+				wait(100);
 			}
-			
+			catch (InterruptedException e) {
+					e.printStackTrace();
+			}
 			notify();
 		}
 	}
 
 	public void printEvenNum() {
 		
+		for(int i=1; i<num; i++) {
+			if(i % 2 == 0) {
+				System.out.println("Even num :" +Thread.currentThread().getName() +" : "+i);
+			}
+		}
+		
 		synchronized (this) {
 			
-			for(int i=0; i<=num; i++) {
-				if(i % 2 == 0) {
-					System.out.println("Even Number:" + Thread.currentThread().getName()+" : "+i);
-				}
-			}
-			
 			try {
-				wait(10);
-			} catch (InterruptedException e) {
+				wait(100);
+			}
+			catch (InterruptedException e) {
 				e.printStackTrace();
 			}
 			notify();
@@ -51,10 +52,11 @@ public class PrintEvenOddNum {
 		
 		Thread t1 = new Thread(new Runnable() {
 			
+			@Override
 			public void run() {
 				p.printOddNum();
 			}
-		}); 
+		});
 		
 		Thread t2 = new Thread(new Runnable() {
 			
@@ -65,6 +67,6 @@ public class PrintEvenOddNum {
 		});
 		
 		t1.start();
-		t2.start();	
+		t2.start();
 	}
 }

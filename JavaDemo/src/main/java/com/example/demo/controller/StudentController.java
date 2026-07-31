@@ -31,5 +31,4 @@ public class StudentController {
 		
 		return new ResponseEntity<Student>(studentService.saveStudent(student), HttpStatus.CREATED);
 	}
-	
 }

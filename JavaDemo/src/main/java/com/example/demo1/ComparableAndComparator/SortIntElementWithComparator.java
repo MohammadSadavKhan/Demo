@@ -10,10 +10,8 @@ public class SortIntElementWithComparator {
 	public static void main(String[] args) {
 		
 		Comparator<Integer> com = new Comparator<Integer>() {
-			
-			public int compare(Integer i , Integer j) {
-			
-				if(i%10 > j%10)
+			public int compare(Integer i, Integer j) {
+				if(i > j)
 					return 1;
 				else
 					return -1;
@@ -21,7 +19,7 @@ public class SortIntElementWithComparator {
 		};
 		
 		List<Integer> list = new ArrayList<>();
-	
+		
 		list.add(10);
 		list.add(3);
 		list.add(45);
@@ -29,14 +27,10 @@ public class SortIntElementWithComparator {
 		list.add(47);
 		list.add(545);
 		
-//		System.out.println("1 : " + list);
-		
-//		Collections.sort(list);
-		
-//		System.out.println("2 : " + list);
+		System.out.println("1 : " + list);
 		
 		Collections.sort(list, com);
 		
-		System.out.println("3 : " + list);
+		System.out.println("2 : " + list);
 	}
 }

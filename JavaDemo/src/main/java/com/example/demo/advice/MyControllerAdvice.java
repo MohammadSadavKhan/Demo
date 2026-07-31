@@ -11,9 +11,10 @@ import org.springframework.web.servlet.mvc.method.annotation.ResponseEntityExcep
 
 import com.example.demo.exception.EmployeeNotFound;
 
-@RestControllerAdvice
-public class MyControllerAdvice extends ResponseEntityExceptionHandler {
-
+//@RestControllerAdvice
+public class MyControllerAdvice 	//	extends ResponseEntityExceptionHandler 
+{
+/*
 	@ExceptionHandler(EmployeeNotFound.class)
 	public ResponseEntity<String> handleEmptyInput(EmployeeNotFound employeeNotFound) {
 		
@@ -26,4 +27,5 @@ public class MyControllerAdvice extends ResponseEntityExceptionHandler {
 		// TODO Auto-generated method stub
 		return new ResponseEntity<Object>("Please change http method type." , HttpStatus.METHOD_NOT_ALLOWED);
 	}
+	*/
 }

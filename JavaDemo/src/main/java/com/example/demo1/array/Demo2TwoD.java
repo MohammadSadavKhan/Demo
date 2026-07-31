@@ -13,15 +13,15 @@ public class Demo2TwoD {
 		
 		for(int row=0; row<arr.length; row++) {
 			
-			for(int col =0 ;col<arr[row].length; col++) {
-				arr[row][col] =count++;
+			for(int col =0; col< arr[row].length; col++) {
+				arr[row][col] = count++;
 			}
 		}
-		
+
 		for(int row=0; row<arr.length; row++) {
 			
-			for(int col =0 ;col<arr[row].length; col++) {
-				System.out.println(arr[row][col]);
+			for(int col =0; col< arr[row].length; col++) {
+				System.out.println("arr["+row+"]["+col+"] = " + arr[row][col]);
 			}
 		}
 	}

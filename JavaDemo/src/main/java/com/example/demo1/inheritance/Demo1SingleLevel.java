@@ -1,15 +1,18 @@
 package com.example.demo1.inheritance;
 
 class A {
+	
 	public void display() {
 		System.out.println("Display from class A");
 	}
 }
 
 class B extends A {
+	
 	public void display() {
 		System.out.println("Display from class B");
 	}
+	
 	public void show() {
 		System.out.println("Show from class B");
 	}
@@ -36,6 +39,6 @@ public class Demo1SingleLevel {
 /*		B b2 = (B) new A();
 		b2.display();
 		b2.show();
-		System.out.println("==============================");  */
+		System.out.println("=============================="); */ 
 	}
 }

@@ -25,8 +25,9 @@ class Rabbit extends Animal {
 }
 
 public class Demo2Overriding {
-
+	
 	public static void main(String[] args) {
+		
 		Animal a = new Animal();
 		a.place();
 		System.out.println("============================");
@@ -34,11 +35,11 @@ public class Demo2Overriding {
 		Dog d = new Dog();
 		d.place();
 		System.out.println("============================");
-
+		
 		Horse h = new Horse();
 		h.place();
 		System.out.println("============================");
-
+		
 		Rabbit r = new Rabbit();
 		r.place();
 		System.out.println("============================");
@@ -46,7 +47,7 @@ public class Demo2Overriding {
 		a = new Dog();
 		a.place();
 		System.out.println("============================");
-
+		
 		a = new Horse();
 		a.place();
 		System.out.println("============================");

@@ -7,6 +7,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 
+import com.example.demo.dto.EmployeeDto;
 import com.example.demo.entity.Employee;
 import com.example.demo.exception.EmployeeNotFound;
 import com.example.demo.repo.EmployeeRepository;
@@ -18,13 +19,21 @@ public class EmployeeServiceImpl implements EmployeeService {
 	EmployeeRepository employeeRepository; 
 	
 	@Override
-	public Employee saveEmployee(Employee employee) {
+	public Employee saveEmployee(EmployeeDto employeeDto) {
 		
-		if(employee.getName().isEmpty() || employee.getName().length() == 0) {
+		Employee employee = new Employee();
+		
+		employee.setName(employeeDto.getName());
+		employee.setSalary(employeeDto.getSalary());
+		employee.setEmail(employeeDto.getEmail());
+System.out.println(employeeDto.getName() +" : "+employeeDto.getSalary()+" : " +employeeDto.getEmail());		
+		return employeeRepository.save(employee);
+		
+/*		if(employee.getName().isEmpty() || employee.getName().length() == 0) {
 			throw new EmployeeNotFound("Input field is empty, please look into it.", HttpStatus.BAD_REQUEST);
 		}
 		
-		return employeeRepository.save(employee);
+		return employeeRepository.save(employee);	*/
 	}
 	
 	@Override

@@ -25,6 +25,9 @@ public class Employee implements Serializable {
 	@Column(name = "salary")
 	private int salary;
 	
+	@Column(name = "email")
+	private String email;
+	
 /*	@OneToOne(cascade = CascadeType.ALL)
 	@JoinColumn(name = "emp_add_id", referencedColumnName = "id")
 	private EmployeeAddress employeeAddress; */
@@ -51,6 +54,14 @@ public class Employee implements Serializable {
 
 	public void setSalary(int salary) {
 		this.salary = salary;
+	}
+
+	public String getEmail() {
+		return email;
+	}
+
+	public void setEmail(String email) {
+		this.email = email;
 	}
 
 /*	public EmployeeAddress getEmployeeAddress() {

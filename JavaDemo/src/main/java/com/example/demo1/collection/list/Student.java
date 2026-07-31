@@ -1,12 +1,13 @@
 package com.example.demo1.collection.list;
 
-public class Student implements Comparable<Student> {
+public class Student {
 
 	private int id;
 	private String name;
 	private int age;
 	
 	public Student(int id, String name, int age) {
+		super();
 		this.id = id;
 		this.name = name;
 		this.age = age;
@@ -14,13 +15,6 @@ public class Student implements Comparable<Student> {
 	
 	public String toString() {
 		return "Id : "+id +" , Name :"+name +" , Age :"+age;
-	}
-	
-	public int compareTo(Student s) {
-		if(this.id < s.getId())
-			return 1;
-		else
-			return -1;
 	}
 
 	public int getId() {

@@ -2,7 +2,7 @@ package com.example.demo.exception;
 
 import org.springframework.http.HttpStatus;
 
-public class EmployeeNotFound extends RuntimeException{
+public class EmployeeNotFound extends RuntimeException {
 
 	private static final long serialVersionUID = 684532503836659186L;
 	

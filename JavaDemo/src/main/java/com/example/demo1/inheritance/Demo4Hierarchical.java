@@ -25,6 +25,7 @@ class C2 extends A2 {
 }
 
 public class Demo4Hierarchical {
+
 	public static void main(String[] args) {
 		
 		A2 a1 = new A2();
@@ -35,7 +36,7 @@ public class Demo4Hierarchical {
 		b1.show();
 		b1.display();
 		System.out.println("==========================");
-
+		
 		C2 c1 = new C2();
 		c1.show();
 		c1.display();
@@ -45,5 +46,8 @@ public class Demo4Hierarchical {
 		a2.show();
 		System.out.println("==========================");
 		
+		A2 a3 = new C2();
+		a3.show();
+		System.out.println("==========================");
 	}
 }
